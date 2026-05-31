@@ -1,0 +1,270 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#4c4546",
+                        "on-surface": "#1b1b1b",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-primary-fixed": "#1b1b1b",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-container": "#1b1b1b",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#1b1b1b",
+                        "surface-container-high": "#e8e8e8",
+                        "primary": "#000000",
+                        "outline": "#7e7576",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-bright": "#f9f9f9",
+                        "secondary": "#5d5f5f",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-tint": "#5e5e5e",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-dim": "#dadada",
+                        "on-background": "#1b1b1b",
+                        "error": "#ba1a1a",
+                        "tertiary": "#000000",
+                        "outline-variant": "#cfc4c5",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-container": "#616363",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#848484",
+                        "on-tertiary-container": "#848484",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "secondary-container": "#dfe0e0",
+                        "on-secondary-fixed-variant": "#454747",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "background": "#f9f9f9",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "inverse-surface": "#303030",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#c6c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1440px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "section-gap": "128px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "label-sm": ["JetBrains Mono"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal-on-hover .hover-content {
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+        .reveal-on-hover:hover .hover-content {
+            opacity: 1;
+        }
+        .logo-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        body {
+            cursor: crosshair;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+<header class="flex justify-between items-center px-margin-mobile h-16 w-full z-50 bg-surface dark:bg-background border-b border-primary dark:border-on-background fixed top-0 left-0">
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-on-background hover:bg-primary hover:text-on-primary transition-colors duration-200 p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 flex items-center justify-center">
+<img alt="VAYNE SELLER" class="h-8 logo-float filter grayscale brightness-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfNSxztR0111kbO2lS5uGdO_QOtIr89CIXsbBB_y7Fg648D910kD7X6DXrqLwvQLfWECPTaJGoM0PYy7T52K3gXgQ9EzicAuYN14KOzBtJF0hHUUrmc-1wlAh3hYfjc1yGyd_FnHJDT5uiBDc_d9zcg1OBwH7OppQEet1PtE_vZ4l0fQ6rA95mP5vbJOWoIDdLDyK9bbAV1l8iEXjr47b77ViNMIb0wFhLwiNIf1SStr8LB-4Fyvxuw0nzGVVviRATe3i14uPWCGE">
+</div>
+<div class="flex items-center">
+<button class="text-primary dark:text-on-background hover:bg-primary hover:text-on-primary transition-colors duration-200 p-2 relative">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+</button>
+</div>
+</header>
+
+<main class="pt-32 pb-16 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<section class="mb-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-end gap-gutter border-b border-primary pb-8">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary block mb-2">Collection</span>
+<h1 class="font-display-lg text-headline-lg md:text-display-lg leading-none">ALL PRODUCTS_01</h1>
+</div>
+</div>
+</section>
+
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter lg:gap-16">
+<article class="group reveal-on-hover">
+<a href="white2.html" class="block">
+    <div class="aspect-[0.7] bg-surface-container relative overflow-hidden mb-6 cursor-pointer">
+    <img alt="ARCHITECT 01 - HEART LOGO FRONT" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUK0x3iHYWU9jahArsdOmfWgBsYzWvm4L6cHAAB1WBbkTlWND5SK6J0lmQV1lKkfxusDYM0lQnEVYWD9ufSSmPBtUkE61f2peNNoxUmCJZXAI7SpJU83wF0oaGBAlNpOgw9LPR7EjdtjlcETM8xNxemhRapZpthFuEwAg6aCBi9o89HjrOPlA2lofDsVAot5ZKpwZ4R85bk8I9rj9yD7UFHJeZmMG4fBFFoA0UswKDEiqEqKs5ZMRqZxtBJjw2SrLCSIuwJJ67RXw">
+    <div class="hover-content absolute inset-0 bg-black/10 backdrop-blur-[2px] flex flex-col justify-end p-gutter">
+    <div class="bg-primary text-on-primary p-4 font-label-sm text-label-sm uppercase flex justify-between items-center translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                VIEW DETAIL
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+    </div>
+    </div>
+    </div>
+</a>
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<a href="white2.html" class="hover:underline">
+    <h3 class="font-headline-md text-headline-md tracking-tight uppercase">ARCHITECT 01 - Crown LOGO</h3>
+</a>
+<p class="font-label-sm text-label-sm text-secondary mt-1">CORE JERSEY TEE / WHITE</p>
+</div>
+<span class="font-body-lg text-body-lg font-bold">$85.00</span>
+</div>
+</article>
+
+<article class="group reveal-on-hover">
+<a href="black.html" class="block">
+    <div class="aspect-[0.7] bg-surface-container relative overflow-hidden mb-6 cursor-pointer">
+    <img alt="ARCHITECT 01 - Crown logo FRONT" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAz0rUdPOXdrLcHg0T8RbxBJwAvbeZo489GiFoAYW1D4eiQrLj-qslOhclCiLS2JJH8w8dKgUkJvWSf9uZ-9mkDpgGWcAj6FiX1GGSFfPbP6ZjOQcAeTWia5HXW5SYktv4S4IhLGa7K6p9YnOdU7Cqbumv7Dgh2_roHhBjwXkZqVKTAIDdVMooiPuvpqjb1Ki5b7nBmFPuTzRHVfJXLsIzj9REla1OskyR-5rUmMoouahNMsFNCyNiK3z8Cb3OnAHJaWHzWcx8aGj0">
+    <div class="hover-content absolute inset-0 bg-black/10 backdrop-blur-[2px] flex flex-col justify-end p-gutter">
+    <div class="bg-primary text-on-primary p-4 font-label-sm text-label-sm uppercase flex justify-between items-center translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                VIEW DETAIL
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+    </div>
+    </div>
+    </div>
+</a>
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<a href="black.html" class="hover:underline">
+    <h3 class="font-headline-md text-headline-md tracking-tight uppercase">ARCHITECT 01 - Heart LOGO</h3>
+</a>
+<p class="font-label-sm text-label-sm text-secondary mt-1">HEAVYWEIGHT TEE / BLACK</p>
+</div>
+<span class="font-body-lg text-body-lg font-bold">$85.00</span>
+</div>  
+</article>
+
+<article class="group reveal-on-hover">
+<a href="blacksmile.html" class="block">
+    <div class="aspect-[0.7] bg-surface-container relative overflow-hidden mb-6 cursor-pointer">
+    <img alt="ARCHITECT 01 - SMILEY BACK" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3Wvf5jDCfTYlshuP0VFRquUMLobNaNEaCqtRppvQ0USkzTcY2vJ7MB2lEbXZb6DCSJrMzFzapzIQg4612ZglTax1HkdQM2xNL0g2vMgtojtciR1GP0G5UVKDB-E2Xyi-6tzU_Prs8cjk379mc2rojj6OzSr-s9BDzqxUsFE2rLldaRGwputZ0JN_1V3KP_mj1pbK93YfLH71KyFSb7Ici6gq3oOvPVqYmhHdUVakEk-qF0BlDlPJP5qrI-dPnNaQc_V4gmGH1f0Y">
+    <div class="hover-content absolute inset-0 bg-black/10 backdrop-blur-[2px] flex flex-col justify-end p-gutter">
+    <div class="bg-primary text-on-primary p-4 font-label-sm text-label-sm uppercase flex justify-between items-center translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                                VIEW DETAIL
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+    </div>
+    </div>
+    </div>
+</a>
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<a href="blacksmile.html" class="hover:underline">
+    <h3 class="font-headline-md text-headline-md tracking-tight uppercase">ARCHITECT 01 - SMILEY BACK</h3>
+</a>
+<p class="font-label-sm text-label-sm text-secondary mt-1">ARTIST SERIES / WHITE</p>
+</div>
+<span class="font-body-lg text-body-lg font-bold">$85.00</span>
+</div>
+</article>
+</section>
+</main>
+
+<footer class="flex flex-col gap-8 px-margin-mobile py-16 mb-16 w-full bg-surface dark:bg-background border-t border-primary dark:border-on-background">
+    <div class="max-w-container-max mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-10">
+        <div>
+            <h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">Contact</h4>
+            <div class="space-y-3 font-body-md text-sm text-secondary">
+                <p class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base">mail</span>
+                    <a href="mailto:support@vayneseller.com" class="hover:text-primary hover:underline">support@vayneseller.com</a>
+                </p>
+                <p class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-base">call</span>
+                    <span>+66 (0) 2-123-4567</span>
+                </p>
+            </div>
+        </div>
+
+        <div>
+            <h4 class="font-label-sm text-label-sm uppercase tracking-widest text-primary mb-4 border-b border-primary/10 pb-2">Follow Us</h4>
+            <div class="flex flex-col gap-3 font-label-sm text-label-sm text-secondary">
+                <a href="https://www.instagram.com/vayneseller?igsh=OGphano1a282N2d1" target="_blank" rel="noopener noreferrer" class="hover:text-primary tracking-widest hover:underline flex items-center gap-1">
+                    INSTAGRAM ↗
+                </a>
+                <a href="https://www.tiktok.com/@vayneseller1?_r=1&_t=ZS-96l7hBuiMRk" target="_blank" rel="noopener noreferrer" class="hover:text-primary tracking-widest hover:underline flex items-center gap-1">
+                    TIKTOK ↗
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pt-8 border-t border-secondary-container flex justify-between items-center">
+        <p class="font-label-sm text-label-sm text-secondary uppercase">© 2024 VAYNE SELLER. ALL RIGHTS RESERVED.</p>
+    </div>
+</footer>
+
+<nav class="fixed bottom-0 left-0 w-full h-16 flex justify-around items-center bg-surface dark:bg-background border-t border-primary dark:border-on-background z-50">
+<a class="flex flex-col items-center justify-center text-primary dark:text-on-background w-full h-full hover:bg-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">circle</span>
+<span class="font-label-sm text-label-sm uppercase">WHITE</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-on-background w-full h-full hover:bg-secondary-container transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">circle</span>
+<span class="font-label-sm text-label-sm uppercase">BLACK</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary dark:bg-on-background text-on-primary dark:text-background w-full h-full scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1">fiber_new</span>
+<span class="font-label-sm text-label-sm uppercase">NEW</span>
+</a>
+</nav>
+
+</body></html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>YOUR BAG | VAYNE SELLER</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+    </style>
+</head>
+<body class="bg-[#f9f9f9] text-black">
+
+  <!-- คัดลอกส่วนนี้ไปวางทับ <nav> เดิมได้เลยครับ -->
+<nav class="flex justify-between items-center px-6 h-16 border-b border-black bg-white sticky top-0 z-50">
+    <button onclick="goBack()" class="material-symbols-outlined cursor-pointer">arrow_back</button>
+    
+    <!-- เปลี่ยนจากตัวอักษรเป็นรูปภาพ Vayne.png -->
+    <a href="#" onclick="location.reload()" class="flex items-center">
+        <img src="Vayne.png" alt="VAYNE" class="h-12 w-auto object-contain">
+    </a>
+
+    <div class="w-6"></div> 
+</nav>
+
+    <main class="max-w-3xl mx-auto px-6 py-12">
+        
+        <div id="cart-page-section">
+            <h1 class="text-3xl font-bold mb-8 uppercase tracking-tight">Your Bag</h1>
+
+            <div id="cart-container" class="space-y-6"></div>
+
+            <div id="empty-cart" class="hidden py-20 text-center">
+                <p class="text-gray-400 mb-6 uppercase text-sm tracking-widest">Your bag is currently empty</p>
+                <a href="product.html" class="inline-block border border-black px-8 py-3 text-sm font-bold uppercase hover:bg-black hover:text-white transition-colors">
+                    Continue Shopping
+                </a>
+            </div>
+
+            <div id="cart-summary" class="mt-12 pt-8 border-t border-black hidden">
+                <div class="flex justify-between mb-4">
+                    <span class="uppercase text-sm opacity-60">Subtotal</span>
+                    <span id="subtotal-price" class="font-bold">$0.00</span>
+                </div>
+                <div class="flex justify-between mb-8">
+                    <span class="uppercase text-sm opacity-60">Shipping</span>
+                    <span class="text-sm">FREE</span>
+                </div>
+                <button onclick="switchPage('pay')" class="w-full bg-black text-white py-5 font-bold uppercase tracking-widest hover:opacity-90 transition-opacity">
+                    Checkout Now
+                </button>
+            </div>
+        </div>
+
+        <div id="pay-page-section" class="hidden">
+            <h1 class="text-3xl font-bold mb-2 uppercase tracking-tight">Pay</h1>
+            <p class="text-xs uppercase text-gray-500 mb-8 tracking-wider">Select your payment method</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mb-8">
+                <button onclick="selectPayment('qr')" id="btn-qr" class="border border-black p-4 text-left flex flex-col justify-between h-28 transition-all bg-black text-white">
+                    <span class="material-symbols-outlined">qr_code_2</span>
+                    <span class="text-xs uppercase font-bold tracking-wider">สแกนจ่าย (QR)</span>
+                </button>
+                <button onclick="selectPayment('card')" id="btn-card" class="border border-gray-200 p-4 text-left flex flex-col justify-between h-28 transition-all hover:border-black bg-white text-black">
+                    <span class="material-symbols-outlined">credit_card</span>
+                    <span class="text-xs uppercase font-bold tracking-wider">บัตรเครดิต</span>
+                </button>
+                <button onclick="selectPayment('transfer')" id="btn-transfer" class="border border-gray-200 p-4 text-left flex flex-col justify-between h-28 transition-all hover:border-black bg-white text-black">
+                    <span class="material-symbols-outlined">account_balance</span>
+                    <span class="text-xs uppercase font-bold tracking-wider">โอนเงินธนาคาร</span>
+                </button>
+            </div>
+
+            <div class="bg-white border border-black p-6 mb-8">
+                
+                <div id="pay-qr" class="text-center py-4">
+                    <p class="text-xs uppercase tracking-widest text-gray-500 mb-4">Scan QR code to pay</p>
+                    <div class="w-44 h-44 bg-gray-100 mx-auto border border-gray-200 flex items-center justify-center mb-4">
+                        <span class="text-xs uppercase mono text-gray-400">[ QR CODE PLACEHOLDER ]</span>
+                    </div>
+                    <p class="text-sm font-bold uppercase">Total Amount: <span id="qr-total" class="mono text-lg">$0.00</span></p>
+                    <p class="text-[10px] text-red-500 uppercase tracking-wider mt-2">* Please pay within 15 minutes</p>
+                </div>
+
+                <div id="pay-card" class="hidden space-y-4">
+                    <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Card Details</p>
+                    <div>
+                        <label class="block text-[10px] uppercase font-bold mb-1">Card Number</label>
+                        <input type="text" placeholder="0000 0000 0000 0000" class="w-full border border-black/20 p-3 text-sm focus:border-black outline-none mono">
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[10px] uppercase font-bold mb-1">Expiry Date</label>
+                            <input type="text" placeholder="MM/YY" class="w-full border border-black/20 p-3 text-sm focus:border-black outline-none mono">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase font-bold mb-1">CVV</label>
+                            <input type="password" placeholder="***" class="w-full border border-black/20 p-3 text-sm focus:border-black outline-none mono">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-[10px] uppercase font-bold mb-1">Name on Card</label>
+                        <input type="text" placeholder="JOHN DOE" class="w-full border border-black/20 p-3 text-sm focus:border-black outline-none uppercase">
+                    </div>
+                </div>
+
+                <div id="pay-transfer" class="hidden space-y-6">
+                    <p class="text-xs uppercase tracking-widest text-gray-500">Bank Transfer Details</p>
+                    <div class="border-b border-gray-100 pb-4">
+                        <p class="text-xs uppercase text-gray-400">Bank Account</p>
+                        <p class="font-bold text-sm">KASIKORNBANK (KBANK)</p>
+                        <p class="mono text-lg font-bold tracking-wider mt-1">012-3-45678-9</p>
+                        <p class="text-xs uppercase text-gray-600 mt-1">Account Name: VAYNE SELLER CO., LTD.</p>
+                    </div>
+                    <div>
+                        <label class="block text-[10px] uppercase font-bold mb-2">Upload Transfer Slip</label>
+                        <input type="file" accept="image/*" class="w-full text-xs text-gray-500 file:mr-4 file:py-2 file:px-4 file:border file:border-black file:text-xs file:font-bold file:uppercase file:bg-white file:text-black hover:file:bg-black hover:file:text-white file:transition-colors file:cursor-pointer">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="space-y-3">
+                <button onclick="confirmPayment()" class="w-full bg-black text-white py-5 font-bold uppercase tracking-widest hover:opacity-90 transition-opacity">
+                    Confirm Payment (<span id="pay-total">$0.00</span>)
+                </button>
+                <button onclick="switchPage('cart')" class="w-full border border-black text-black py-4 text-xs font-bold uppercase tracking-widest hover:bg-black hover:text-white transition-colors">
+                    Back to Bag
+                </button>
+            </div>
+        </div>
+
+    </main>
+
+    <script>
+        // ประกาศตัวแปรเก็บหน้าปัจจุบัน
+        let currentPage = 'cart'; 
+        let currentTotal = 0;
+
+        function renderCart() {
+            const cartContainer = document.getElementById('cart-container');
+            const emptyCart = document.getElementById('empty-cart');
+            const cartSummary = document.getElementById('cart-summary');
+            const subtotalDisplay = document.getElementById('subtotal-price');
+            
+            let cart = JSON.parse(localStorage.getItem('vayne_cart')) || [];
+
+            if (cart.length === 0) {
+                cartContainer.innerHTML = '';
+                emptyCart.classList.remove('hidden');
+                cartSummary.classList.add('hidden');
+                // ถ้าลบจนตะกร้าว่างขณะอยู่หน้า Pay ให้เด้งกลับหน้า Cart
+                if(currentPage === 'pay') switchPage('cart');
+                return;
+            }
+
+            emptyCart.classList.add('hidden');
+            cartSummary.classList.remove('hidden');
+
+            let total = 0;
+            cartContainer.innerHTML = cart.map((item, index) => {
+                total += item.price * item.quantity;
+                return `
+                    <div class="flex gap-6 pb-6 border-b border-gray-100 items-start">
+                        <div class="w-24 h-32 bg-gray-100 flex-shrink-0 border border-gray-200">
+                            <img src="${item.img}" class="w-full h-full object-contain">
+                        </div>
+                        <div class="flex-grow">
+                            <div class="flex justify-between items-start mb-1">
+                                <h2 class="font-bold text-sm uppercase leading-tight">${item.name}</h2>
+                                <button onclick="removeItem(${index})" class="material-symbols-outlined text-gray-400 text-sm hover:text-red-500">close</button>
+                            </div>
+                            <p class="text-xs text-gray-500 mb-4 uppercase">Color: ${item.color} / Size: ${item.size}</p>
+                            
+                            <div class="flex justify-between items-end">
+                                <div class="flex items-center border border-black/10 px-2 py-1 gap-4">
+                                    <button onclick="updateQty(${index}, -1)" class="text-lg">-</button>
+                                    <span class="mono text-xs">${item.quantity}</span>
+                                    <button onclick="updateQty(${index}, 1)" class="text-lg">+</button>
+                                </div>
+                                <span class="font-bold text-sm">$${(item.price * item.quantity).toFixed(2)}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            currentTotal = total;
+            subtotalDisplay.innerText = `$${total.toFixed(2)}`;
+            document.getElementById('qr-total').innerText = `$${total.toFixed(2)}`;
+            document.getElementById('pay-total').innerText = `$${total.toFixed(2)}`;
+        }
+
+        function removeItem(index) {
+            let cart = JSON.parse(localStorage.getItem('vayne_cart')) || [];
+            cart.splice(index, 1);
+            localStorage.setItem('vayne_cart', JSON.stringify(cart));
+            renderCart();
+        }
+
+        function updateQty(index, change) {
+            let cart = JSON.parse(localStorage.getItem('vayne_cart')) || [];
+            cart[index].quantity += change;
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            localStorage.setItem('vayne_cart', JSON.stringify(cart));
+            renderCart();
+        }
+
+        // ฟังก์ชันสลับการแสดงผลหน้าหน้าเว็บ (Cart / Pay)
+        function switchPage(page) {
+            currentPage = page;
+            const cartSection = document.getElementById('cart-page-section');
+            const paySection = document.getElementById('pay-page-section');
+
+            if(page === 'pay') {
+                cartSection.classList.add('hidden');
+                paySection.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                paySection.classList.add('hidden');
+                cartSection.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // ฟังก์ชันสำหรับปุ่ม Back บน Navigation bar
+        function goBack() {
+            if(currentPage === 'pay') {
+                switchPage('cart');
+            } else {
+                // หากอยู่หน้าตะกร้า กดกลับจะลิงก์ไปหน้าสินค้าหลัก
+                window.location.href = 'product.html';
+            }
+        }
+
+        // ฟังก์ชันสลับฟอร์มจ่ายเงินในหน้า Pay
+        function selectPayment(method) {
+            const qrForm = document.getElementById('pay-qr');
+            const cardForm = document.getElementById('pay-card');
+            const transferForm = document.getElementById('pay-transfer');
+
+            const btnQr = document.getElementById('btn-qr');
+            const btnCard = document.getElementById('btn-card');
+            const btnTransfer = document.getElementById('btn-transfer');
+
+            // ซ่อนทุกฟอร์ม ล้างคลาสปุ่มแอคทีฟ
+            [qrForm, cardForm, transferForm].forEach(el => el.classList.add('hidden'));
+            [btnQr, btnCard, btnTransfer].forEach(btn => {
+                btn.className = "border border-gray-200 p-4 text-left flex flex-col justify-between h-28 transition-all hover:border-black bg-white text-black";
+            });
+
+            // แสดงฟอร์มและปุ่มตามที่เลือก
+            if(method === 'qr') {
+                qrForm.classList.remove('hidden');
+                btnQr.className = "border border-black p-4 text-left flex flex-col justify-between h-28 transition-all bg-black text-white";
+            } else if(method === 'card') {
+                cardForm.classList.remove('hidden');
+                btnCard.className = "border border-black p-4 text-left flex flex-col justify-between h-28 transition-all bg-black text-white";
+            } else if(method === 'transfer') {
+                transferForm.classList.remove('hidden');
+                btnTransfer.className = "border border-black p-4 text-left flex flex-col justify-between h-28 transition-all bg-black text-white";
+            }
+        }
+
+        // ฟังก์ชันเมื่อกดปุ่มยืนยันการชำระเงิน
+        function confirmPayment() {
+            alert(`ORDER CONFIRMED!\nThank you for purchasing VAYNE clothing.\nTotal amount paid: $${currentTotal.toFixed(2)}`);
+            // เคลียร์ตะกร้าเมื่อจ่ายเงินเสร็จ
+            localStorage.removeItem('vayne_cart');
+            window.location.href = 'product.html'; 
+        }
+
+        renderCart();
+    </script>
+</body>
+</html>

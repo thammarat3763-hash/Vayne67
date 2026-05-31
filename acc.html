@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>VAYNE | Create Account</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#cfc4c5",
+                        "secondary": "#5d5f5f",
+                        "on-surface": "#1b1b1b",
+                        "on-background": "#1b1b1b",
+                        "primary": "#000000",
+                        "on-primary": "#ffffff",
+                        "background": "#f9f9f9"
+                    },
+                    "spacing": {
+                        "section-gap": "180px",
+                        "margin-desktop": "80px",
+                        "margin-mobile": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "label-sm": ["JetBrains Mono"],
+                        "headline-lg": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        input:focus { outline: none; border-color: #000000 !important; box-shadow: none !important; }
+        .btn-invert:hover { background-color: #ffffff; color: #000000; border: 2px solid #000000; }
+        .label-transition { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        /* ปรับแต่ง Scrollbar ให้เข้ากับดีไซน์ */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #000; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+
+<header class="w-full top-0 sticky border-b-2 border-primary bg-background flex justify-center items-center px-margin-mobile md:px-margin-desktop h-28 z-50">
+    <div class="flex items-center justify-center">
+        <!-- ขยายโลโก้ให้ใหญ่ขึ้น -->
+        <img alt="VAYNE Logo" class="h-20 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsV229HZhPi1ahFv8Cj36z-mQ6qZ9jIwQtgpwtD7A2ZoSO0NLJkePl5N3gf2iZ7aF68-Xk69ZxqmmxDdjgVauKBnPAMSazY3gnkGdyLbLOjAh8m-yLdixfISzMNxCzOUihlQCOf20V2s70NYvhP53WVIRJROtjoZLcj42Yb3zhMtQlTlVpTWDkEAZ423Os43yvrB9_kkBvcnm6vvttWG1kBftAtddqqlmN1HQ-uQUV2MCzK9ns_wJNXkgn3tdFQ-_ZFrynXOXRQ6U"/>
+    </div>
+</header>
+
+<main class="min-h-[calc(100vh-224px)] flex items-center justify-center py-24 px-margin-mobile">
+    <!-- ขยาย max-w เป็น 800px ให้ดู Grand -->
+    <div class="w-full max-w-[800px] flex flex-col gap-20"> 
+        <div class="text-center md:text-left">
+            <!-- ขยาย Font หัวข้อเป็น text-6xl หรือ 64px -->
+            <h1 class="text-6xl md:text-7xl font-black uppercase tracking-[calc(-0.05em)] mb-6 leading-none">Create Account</h1>
+            <p class="text-2xl text-secondary font-light">Join the architectural collective archive.</p>
+        </div>
+
+        <form class="flex flex-col gap-16" onsubmit="window.location.href='login.html'; return false;">
+            <div class="flex flex-col gap-16"> 
+                <div class="relative">
+                    <label class="label-transition font-label-sm text-base uppercase text-secondary mb-4 block tracking-widest" for="name">Full Name</label>
+                    <input required class="w-full bg-transparent border-t-0 border-l-0 border-r-0 border-b-4 border-primary py-6 px-0 text-3xl font-semibold transition-all placeholder:text-outline-variant/30" id="name" placeholder="JOHN DOE" type="text"/>
+                </div>
+                <div class="relative">
+                    <label class="label-transition font-label-sm text-base uppercase text-secondary mb-4 block tracking-widest" for="email">Email Address</label>
+                    <input required class="w-full bg-transparent border-t-0 border-l-0 border-r-0 border-b-4 border-primary py-6 px-0 text-3xl font-semibold transition-all placeholder:text-outline-variant/30" id="email" placeholder="ARCHIVE@VAYNE.XYZ" type="email"/>
+                </div>
+                <div class="relative">
+                    <label class="label-transition font-label-sm text-base uppercase text-secondary mb-4 block tracking-widest" for="password">Password</label>
+                    <input required class="w-full bg-transparent border-t-0 border-l-0 border-r-0 border-b-4 border-primary py-6 px-0 text-3xl font-semibold transition-all placeholder:text-outline-variant/30" id="password" placeholder="••••••••" type="password"/>
+                </div>
+            </div>
+
+            <!-- ปุ่มขนาดยักษ์ py-10 -->
+            <button class="w-full bg-primary text-on-primary py-10 font-label-sm text-xl uppercase tracking-[0.4em] transition-all duration-500 active:scale-[0.97] btn-invert border-2 border-transparent shadow-2xl" type="submit">
+                Create Account
+            </button>
+        </form>
+
+        <div class="flex flex-col gap-12 items-center">
+            <div class="w-full h-[2px] bg-outline-variant/40"></div>
+            <div class="flex flex-col items-center gap-6">
+                <span class="text-2xl text-secondary">Already a member?</span>
+                <a class="font-label-sm text-lg uppercase underline underline-offset-[12px] tracking-[0.2em] hover:text-primary transition-all decoration-2" href="login.html">
+                    Return to Login
+                </a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="w-full border-t-2 border-primary bg-background flex flex-col md:flex-row justify-between items-center py-16 px-margin-mobile md:px-margin-desktop gap-8">
+    <span class="text-5xl font-black text-primary tracking-tighter italic">VAYNE</span>
+    <p class="font-label-sm text-sm text-secondary opacity-80 uppercase tracking-widest">© 2024 VAYNE ARCHITECTURAL STREETWEAR — ALL RIGHTS RESERVED</p>
+</footer>
+
+<script>
+    document.querySelectorAll('input').forEach(input => {
+        input.addEventListener('focus', () => {
+            input.previousElementSibling.classList.replace('text-secondary', 'text-primary');
+            input.previousElementSibling.classList.add('translate-x-4'); 
+        });
+        input.addEventListener('blur', () => {
+            input.previousElementSibling.classList.replace('text-primary', 'text-secondary');
+            input.previousElementSibling.classList.remove('translate-x-4');
+        });
+    });
+</script>
+</body>
+</html>

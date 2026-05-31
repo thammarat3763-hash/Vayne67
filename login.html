@@ -1,0 +1,216 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Login | VAYNE SELLER</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f9f9f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #000;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#5e5e5e",
+                        "primary-container": "#1b1b1b",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-surface-variant": "#4c4546",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-highest": "#e2e2e2",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#1b1b1b",
+                        "tertiary-fixed": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#dfe0e0",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-secondary-container": "#616363",
+                        "outline-variant": "#cfc4c5",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "outline": "#7e7576",
+                        "on-surface": "#1b1b1b",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#303030",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-primary-container": "#848484",
+                        "primary": "#000000",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "surface": "#f9f9f9",
+                        "surface-container": "#eeeeee",
+                        "secondary": "#5d5f5f",
+                        "on-secondary-fixed-variant": "#454747",
+                        "inverse-primary": "#c6c6c6",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-variant": "#e2e2e2",
+                        "surface-dim": "#dadada",
+                        "on-background": "#1b1b1b",
+                        "background": "#f9f9f9",
+                        "tertiary-fixed-dim": "#c6c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "section-gap": "128px",
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "container-max": "1440px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "label-sm": ["JetBrains Mono"],
+                        "headline-md": ["Inter"],
+                        "headline-lg-mobile": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-primary selection:bg-primary selection:text-on-primary">
+
+<header class="fixed top-0 left-0 w-full h-16 flex items-center justify-center px-margin-mobile md:px-margin-desktop z-50 bg-background border-b border-primary">
+<div class="flex items-center gap-2">
+<span class="font-display-lg text-body-lg tracking-tighter font-black text-primary">VAYNE SELLER</span>
+</div>
+</header>
+
+<main class="min-h-screen pt-16 flex items-center justify-center">
+<div class="w-full max-w-[440px] px-margin-mobile py-section-gap flex flex-col items-center">
+<div class="mb-12">
+<img alt="Vayne Seller Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCACIDEDV8JDaB17eACHVMV4WqPHlbcHzsIHlYMAtde9qpBdvpk2zqEj93hGhuZsT69v4Jg2cC848G07-r8RMW3uxWjzmOSgduE1Y7ZN2iIiQVlKSM_DAXwaAy7RN4veaAzlngptRK63tGWeUAsDrokT59fDHlepgyHJCp_Vhl6KAc00Jx45mubebgJ_F0hoRmdoPr5b8BrPJCUAz9Nza3ZT3s-tuwckGVmzoc78oA5Sm2KETgP7TlmWPuW7AkCzbl723OHqaAH0so">
+</div>
+<div class="w-full text-left mb-12">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase tracking-widest border-l-4 border-primary pl-4">LOGIN</h1>
+<p class="font-body-md text-body-md text-secondary mt-2 opacity-60">Identity verification required.</p>
+</div>
+
+<!-- แก้ไข action ของฟอร์ม หรือใช้ id สำหรับสคริปต์ -->
+<form id="loginForm" class="w-full space-y-10">
+<div class="group relative">
+<label class="font-label-sm text-label-sm uppercase mb-2 block text-secondary group-focus-within:text-primary transition-colors">
+                        Email Address
+                    </label>
+<input required class="w-full bg-transparent border-t-0 border-x-0 border-b border-primary p-0 pb-3 font-body-md text-body-md focus:ring-0 focus:border-primary placeholder:text-surface-container-highest" placeholder="identity@vayne.com" type="email">
+</div>
+<div class="group relative">
+<div class="flex justify-between items-center mb-2">
+<label class="font-label-sm text-label-sm uppercase text-secondary group-focus-within:text-primary transition-colors">
+                            Security Key
+                        </label>
+<a class="font-label-sm text-[10px] uppercase tracking-tighter hover:underline opacity-50 hover:opacity-100" href="#">Recovery</a>
+</div>
+<input required class="w-full bg-transparent border-t-0 border-x-0 border-b border-primary p-0 pb-3 font-body-md text-body-md focus:ring-0 focus:border-primary placeholder:text-surface-container-highest" placeholder="••••••••" type="password">
+</div>
+
+<!-- ปุ่ม SIGN IN ที่แก้ไขแล้ว -->
+<button id="signInBtn" class="w-full h-16 bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-[0.2em] hover:bg-on-primary hover:text-primary hover:border hover:border-primary transition-all duration-300 flex items-center justify-center gap-4 group" type="submit">
+<span class="">SIGN IN</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-2 transition-transform">arrow_right_alt</span>
+</button>
+</form>
+
+<div class="w-full flex items-center gap-4 my-12">
+<div class="flex-grow h-[1px] bg-primary opacity-20"></div>
+<span class="font-label-sm text-[10px] text-secondary">OR CONTINUE WITH</span>
+<div class="flex-grow h-[1px] bg-primary opacity-20"></div>
+</div>
+<div class="w-full grid grid-cols-2 gap-gutter">
+<button class="h-14 border border-primary flex items-center justify-center gap-2 font-label-sm text-[10px] uppercase tracking-widest hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-lg">brand_family</span>
+<span class="">APPLE</span>
+</button>
+<button class="h-14 border border-primary flex items-center justify-center gap-2 font-label-sm text-[10px] uppercase tracking-widest hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-lg">login</span>
+<span class="">GOOGLE</span>
+</button>
+</div>
+<div class="mt-16 text-center">
+<p class="font-body-md text-body-md text-secondary">
+                    Not a member yet? 
+                    <a class="text-primary font-bold underline decoration-1 underline-offset-4 hover:decoration-2 transition-all" href="#">REGISTER</a>
+</p>
+</div>
+</div>
+</main>
+
+<footer class="w-full flex flex-col gap-8 px-margin-mobile md:px-margin-desktop py-12 mb-0 border-t border-primary">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-tighter">
+                © 2024 VAYNE SELLER. ALL RIGHTS RESERVED.
+            </span>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary underline transition-colors" href="#">SHIPPING</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary underline transition-colors" href="#">CONTACT</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary underline transition-colors" href="#">INSTAGRAM</a>
+</div>
+</div>
+</footer>
+
+<div class="fixed inset-0 pointer-events-none z-[-1] opacity-[0.03]" style="background-image: linear-gradient(#000 1px, transparent 1px), linear-gradient(90deg, #000 1px, transparent 1px); background-size: 40px 40px;"></div>
+
+<script>
+        const loginForm = document.getElementById('loginForm');
+        const submitBtn = document.getElementById('signInBtn');
+
+        // ฟังก์ชันเมื่อกดยืนยันฟอร์ม
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault(); // ป้องกันฟอร์มรีเฟรชหน้า
+            
+            // เปลี่ยนเส้นทางไปยังหน้าสินค้า (ตรวจสอบให้แน่ใจว่าชื่อไฟล์ตรงกัน)
+            window.location.href = "products.html"; 
+        });
+
+        // Micro-interactions สำหรับปุ่ม
+        submitBtn.addEventListener('mousedown', () => submitBtn.classList.add('scale-[0.98]'));
+        submitBtn.addEventListener('mouseup', () => submitBtn.classList.remove('scale-[0.98]'));
+        submitBtn.addEventListener('mouseleave', () => submitBtn.classList.remove('scale-[0.98]'));
+    </script>
+</body></html>
